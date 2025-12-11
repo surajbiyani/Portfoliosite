@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Card</title>
+
+    <!-- INTERNAL CSS -->
+    <style>
+      body {
+        font-family: "Poppins", sans-serif;
+        background: #f0f2f5;
+        padding: 40px;
+      }
+
+      .contact-card {
+        max-width: 350px;
+        margin: 0 auto;
+        padding: 25px;
+        background: #ffffff;
+        border-radius: 20px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+        text-align: center;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+
+      .contact-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18);
+      }
+
+      .profile-img {
+        width: 95px;
+        height: 95px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #6c63ff;
+        margin-bottom: 15px;
+      }
+
+      .contact-card h2 {
+        font-size: 1.4rem;
+        color: #222;
+        margin-bottom: 5px;
+      }
+
+      .role {
+        font-size: 0.95rem;
+        color: #777;
+        margin-bottom: 15px;
+      }
+
+      .info {
+        margin-top: 15px;
+        font-size: 0.95rem;
+        text-align: left;
+        padding: 0 10px;
+        color: #333;
+      }
+
+      .info div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 8px 0;
+      }
+
+      .info i {
+        font-size: 18px;
+        color: #6c63ff;
+      }
+
+      .contact-card a {
+        text-decoration: none;
+        color: #6c63ff;
+        font-weight: 600;
+      }
+
+      .contact-card a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="contact-card">
+      <img src="images/Profile.jpg" alt="Profile Photo" class="profile-img" />
+
+      <h2>Suraj Biyani</h2>
+      <p class="role">Frontend Developer | React Developer</p>
+
+      <div class="info">
+        <div><i>📞</i> <span>+91 8483846823</span></div>
+        <div>
+          <i>📧</i>
+          <span><a href="mailto:biyanisuraj1@.com">biyanisuraj1@.com</a></span>
+        </div>
+        <div><i>📍</i> <span>Pune, Maharashtra</span></div>
+        <div>
+          <i>🌐</i>
+          <span
+            ><a href="./index.html" target="_blank">Myportfolio.com</a></span
+          >
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

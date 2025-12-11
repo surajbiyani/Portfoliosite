@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SNB FrontEnd</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script src="index.js" defer></script>
+  </head>
+  <body>
+    <!-- header section -->
+    <header class="main-header">
+      <img src="./images/LOGO.jpg" alt="Website Logo" class="logo" />
+
+      <!-- Hamburger menu for mobile -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <!-- nav section -->
+      <nav class="navbar">
+        <ul class="navbar-lists">
+          <li><a href="#Home" class="nav-links home-link">Home</a></li>
+          <li><a href="#about-sec" class="nav-links about-link">About</a></li>
+          <li>
+            <a href="#Portfolio-section" class="nav-links portfolio-link"
+              >Projects</a
+            >
+          </li>
+          <li>
+            <a href="#Service-sec" class="nav-links service-link">Services</a>
+          </li>
+          <li>
+            <a href="#contact-us" class="nav-links contact-link">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- hero section -->
+    <main>
+      <section class="section-hero" id="Home">
+        <div class="container grid grid-two-column">
+          <div class="section-hero-data">
+            <p class="hero-top-data">This is me</p>
+            <h1 class="hero-heading">SNB FrontEnd2000</h1>
+            <p class="hero-para">
+              Hello, I'm Suraj Biyani - A FrontEnd Developer & Youtuber.
+            </p>
+            <a
+              href="https://www.linkedin.com/in/suraj-biyani-0b674428b"
+              class="btn hireme-btn"
+            >
+              Open to Work
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="22px"
+                viewBox="0 -960 960 960"
+                width="22px"
+                fill="#fff"
+              >
+                <path
+                  d="m256-240-56-56 384-384H240v-80h480v480h-80v-344L256-240Z"
+                />
+              </svg>
+            </a>
+          </div>
+          <div class="section-hero-image">
+            <img src="images/Profile.jpg" alt="Suraj Biyani" class="hero-img" />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- about section -->
+    <section class="section-about section" id="about-sec">
+      <div class="container grid grid-two-column">
+        <div class="bio-img-container">
+          <img src="images/About_me.jpg" alt="About Me" class="bio-image" />
+        </div>
+        <div class="bio-data">
+          <h2 class="biodata-heading">About Me</h2>
+          <p class="bio-para">
+            I'm <span class="bio-para-span">Suraj Biyani</span>, a Web Developer
+            and Computer Science student with 2+ years of experience. I
+            specialize in building clean, responsive, and dynamic websites using
+            HTML, CSS, JavaScript, React, NextJs, PostgreSQL, Prisma, and
+            MongoDB. I'm diving deeper into backend and DevOps, and open to
+            exciting opportunities where I can grow and build amazing digital
+            experiences.
+          </p>
+
+          <div class="bio-data-stats">
+            <div class="bio-stats" style="--w: 99%">
+              <h3>HTML</h3>
+              <div class="bio-progress-bar"><span>99%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 90%">
+              <h3>CSS / Tailwind</h3>
+              <div class="bio-progress-bar"><span>90%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 85%">
+              <h3>JavaScript</h3>
+              <div class="bio-progress-bar"><span>85%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 89%">
+              <h3>React</h3>
+              <div class="bio-progress-bar"><span>89%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 85%">
+              <h3>SQL</h3>
+              <div class="bio-progress-bar"><span>85%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 80%">
+              <h3>Redux</h3>
+              <div class="bio-progress-bar"><span>80%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 90%">
+              <h3>Git</h3>
+              <div class="bio-progress-bar"><span>90%</span></div>
+            </div>
+            <div class="bio-stats" style="--w: 87%">
+              <h3>Postman</h3>
+              <div class="bio-progress-bar"><span>87%</span></div>
+            </div>
+          </div>
+
+          <div class="bio-data-btn">
+            <a href="images/Resume-N.docx" download class="resume-btn btn"
+              >Download CV⬇️</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- portfolio section -->
+    <section class="section section-portfolio" id="Portfolio-section">
+      <div class="container">
+        <h2>My Creations</h2>
+        <p>
+          A showcase of my front-end development work, where I transform ideas
+          into interactive and visually engaging digital experiences.
+        </p>
+      </div>
+
+      <!-- Portfolio buttons -->
+      <div class="p-btns">
+        <div class="btn-p-btn btn active" id="website-btn">Website</div>
+        <div class="btn-p-btn btn" id="youtube-btn">YouTube</div>
+      </div>
+
+      <!-- Website Projects -->
+      <div
+        class="container grid grid-three-column Portfolio-imges"
+        id="projects-container"
+      >
+        <div class="img-overlay">
+          <img src="images/prj1-cover.avif" alt="mywork1" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/Justlandingpage2/"
+              target="_blank"
+              class="common-heading"
+              >Project 1</a
+            >
+          </div>
+        </div>
+        <div class="img-overlay">
+          <img src="images/prj2-cover.avif" alt="mywork2" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/foodsite/"
+              target="_blank"
+              class="common-heading"
+              >Project 2</a
+            >
+          </div>
+        </div>
+        <div class="img-overlay">
+          <img src="images/prj3-cover.avif" alt="mywork3" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/ModernAnimatescrollingwebpage/"
+              target="_blank"
+              class="common-heading"
+              >Project 3</a
+            >
+          </div>
+        </div>
+        <div class="img-overlay">
+          <img src="images/prj4-cover.avif" alt="mywork4" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/GuessNumberGameApp/"
+              target="_blank"
+              class="common-heading"
+              >Project 4</a
+            >
+          </div>
+        </div>
+        <div class="img-overlay">
+          <img src="images/prj5-cover.avif" alt="mywork5" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/MyMABBOOK/"
+              target="_blank"
+              class="common-heading"
+              >Project 5</a
+            >
+          </div>
+        </div>
+        <div class="img-overlay">
+          <img src="images/prj6-cover.avif" alt="mywork6" />
+          <div class="overlay">
+            <a
+              href="https://surajbiyani.github.io/Movie-Booking-App/"
+              target="_blank"
+              class="common-heading"
+              >Project 6</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <!-- YouTube Videos -->
+      <div
+        class="container grid grid-two-column youtube-container"
+        id="youtube-container"
+        style="display: none"
+      >
+        <div class="video-wrapper">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/52Tjs4JvZ78"
+            title="YouTube video2"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-wrapper">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/vZIeMLIwH7E"
+            title="YouTube Video2"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-wrapper">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/jCr8sHS_Wq4"
+            title="YouTube video 3"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <div class="video-wrapper">
+          <iframe
+            width="560"
+            height="315"
+            src="https://www.youtube.com/embed/2-r6YnJTIow"
+            title="YouTube video 4"
+            frameborder="0"
+            allowfullscreen
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- seervice section start  -->
+    <section class="section section-services" id="Service-sec">
+      <div class="s-container">
+        <h2>Services</h2>
+        <p>
+          We offer end-to-end front-end development services, from UI design and
+          responsive layout creation to building interactive and
+          high-performance web applications.
+        </p>
+        <p>------------------------------------------</p>
+      </div>
+      <!-- services offer card -->
+
+      <div class="container grid grid-three-column" id="s-cards">
+        <div class="service-card">
+          <img
+            src="images/desktop.png"
+            alt="Webdevelopment"
+            class="service-icon"
+          />
+          <h3>Web Development</h3>
+          <p>
+            We create high-quality websites with smooth performance, intuitive
+            layouts, and a seamless user experience.
+          </p>
+        </div>
+        <div class="service-card">
+          <img src="images/designer.png" alt="UI/UX" class="service-icon" />
+          <h3>UI/UX Improvements</h3>
+          <p>
+            We improve UI/UX designs by refining layouts, enhancing usability,
+            and creating smoother user journeys.
+          </p>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/responsive-design.png"
+            alt="Responsive_design"
+            class="service-icon"
+          />
+          <h3>Responsive Design</h3>
+          <p>
+            We build responsive interfaces that maintain clarity, design
+            quality, and functionality on every screen.
+          </p>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/portfolio.png"
+            alt="Portfolio Websitest"
+            class="service-icon"
+          />
+          <h3>Portfolio Websites</h3>
+          <p>
+            We design clean, responsive portfolio sites that showcase your
+            projects in a visually appealing and organized way.
+          </p>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/landing-page.png"
+            alt="Landing Pages"
+            class="service-icon"
+          />
+          <h3>Landing Pages</h3>
+          <p>
+            We create high-converting landing pages designed to capture
+            attention and drive user action.
+          </p>
+        </div>
+        <div class="service-card">
+          <img
+            src="images/react.png"
+            alt="React Web Apps"
+            class="service-icon"
+          />
+          <h3>React Web Apps</h3>
+          <p>
+            We build efficient React-based solutions that optimize performance
+            and provide seamless user interactions.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- seervice section end -->
+
+    <!-- freelancing section start  -->
+    <section class="section section-freelancing">
+      <div class="overlay"></div>
+      <div class="container">
+        <h2>
+          I'm <span class="freelance-span">available</span> for freelancing
+        </h2>
+        <p>
+          We provide modern, reliable, and high-quality web development services
+          tailored to help individuals, startups, and businesses build a strong
+          online presence. My work focuses on clean design, smooth
+          functionality, and responsive layouts that perform well on all screen
+          sizes.
+        </p>
+        <a href="./contact.html" class="btn">HIRE ME</a>
+      </div>
+    </section>
+    <!-- freelancing section End  -->
+
+    <!-- map inserting -->
+    <section class="map">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3781.41264273399!2d73.73617707496493!3d18.600500782508682!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b97daa921ba5%3A0xe899c1789299c048!2sLaxmi%20Chowk%20Rd%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1765477369843!5m2!1sen!2sin"
+        width="100%"
+        height="450"
+        style="border: 0"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+      ></iframe>
+    </section>
+
+    <!-- section contact us start  -->
+    <section class="section section-contact-us" id="contact-us">
+      <div class="container">
+        <h2>CONTACT US</h2>
+      </div>
+      <div class="contact-main contact-container">
+        <form action="#">
+          <div class="grid grid-two-column">
+            <div>
+              <label for="username"></label>
+              <input
+                type="text"
+                name="username"
+                id="username"
+                placeholder="enter a username"
+                required
+              />
+            </div>
+            <div>
+              <label for="email"></label>
+              <input
+                type="email"
+                name="email"
+                id="email"
+                placeholder="enter an email address"
+                required
+              />
+            </div>
+          </div>
+          <div>
+            <label for="subject"></label>
+            <input
+              type="text"
+              name="subject"
+              id="subject"
+              placeholder="subject"
+              required
+            />
+          </div>
+          <div>
+            <label for="textarea"></label>
+            <textarea
+              name="textarea"
+              id="textarea"
+              cols="30"
+              rows="10"
+              required
+            ></textarea>
+          </div>
+          <div>
+            <input
+              type="submit"
+              name="submit"
+              id="submit"
+              class="btn"
+              required
+            />
+          </div>
+        </form>
+        <div id="form-popup" class="form-popup">
+          <p>Data submitted successfully ✅</p>
+          <span class="close-popup">&times;</span>
+        </div>
+      </div>
+    </section>
+    <!-- section contact us end -->
+
+    <footer id="footer">
+      <div class="container grid grid-four-column">
+        <div class="f-about">
+          <h3>About</h3>
+          <p>We create modern, responsive, and user-focused web experiences.</p>
+        </div>
+        <div class="f-links">
+          <h3>Links</h3>
+          <ul>
+            <li><a href="#Home">👉 Home</a></li>
+            <li><a href="#about-sec">👉 About</a></li>
+            <li><a href="#Portfolio-section">👉 Projects</a></li>
+            <li><a href="#Service-sec">👉 Services</a></li>
+            <li><a href="#contact-us">👉 Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="f-services">
+          <h3>Services</h3>
+          <ul>
+            <li><a href="#s-cards">👉 Web Development</a></li>
+            <li><a href="#s-cards">👉 UI/UX Improvements</a></li>
+            <li><a href="#s-cards">👉 Responsive Design</a></li>
+            <li><a href="#s-cards">👉 Portfolio Websites</a></li>
+            <li><a href="#s-cards">👉 Landing Pages</a></li>
+            <li><a href="#s-cards">👉 React Web Apps</a></li>
+          </ul>
+        </div>
+        <div class="f-address">
+          <h3>Have a Questions?</h3>
+          <address>
+            <div><span>📍</span> Pune, India.</div>
+            <div>
+              <span>📞</span><a href="tel:+918483846823">+91 8483846823</a>
+            </div>
+            <div>
+              <span>📧</span
+              ><a href="mailto:biyanisuraj1@gmail.com"
+                >biyanisuraj1@gmail.com</a
+              >
+            </div>
+          </address>
+        </div>
+      </div>
+      <div class="container">
+        <div class="f-social-icons">
+          <a
+            href="https://www.linkedin.com/in/suraj-biyani-0b674428b/"
+            target="_blank"
+            ><img
+              src="images/linkedin.png"
+              alt="linkedin_image"
+              class="social_link"
+          /></a>
+          <a href="https://www.youtube.com/@surajbiyani9705"
+            ><img
+              src="images/youtube.png"
+              alt="YouTube_Image"
+              class="social_link"
+          /></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 <span>Suraj Biyani</span> • All Rights Reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
